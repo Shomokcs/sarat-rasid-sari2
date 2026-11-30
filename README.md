@@ -76,10 +76,9 @@ The project reached the **Preliminary Design Review (PDR)** stage, presenting it
 
 ## 📸 Project Gallery
 
-
-![Team](<img width="273" height="338" alt="teamSarat" src="https://github.com/user-attachments/assets/967e8428-7794-4723-a662-47af833f18fb" />
-)
-
+<p align="center">
+  <img width="273" height="338" alt="Team Sarat" src="https://github.com/user-attachments/assets/967e8428-7794-4723-a662-47af833f18fb" />
+</p>
 ![System Architecture](images/system-architecture.png)
 
 ![Data Flow](images/data-flow.png)
