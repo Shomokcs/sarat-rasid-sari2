@@ -2,7 +2,6 @@
 
 ### 6U CubeSat Concept for Remote Oil & Gas Pipeline Monitoring
 
-**Team Sarat ** 🇸🇦
 
 🏆 **Finalist Team – Top 6 out of 600+ Participating Teams**
 
@@ -77,9 +76,9 @@ The project reached the **Preliminary Design Review (PDR)** stage, presenting it
 
 ## 📸 Project Gallery
 
-*Selected presentation slides and system visuals.*
 
-![Mission Overview](images/mission-overview.png)
+![Team](<img width="273" height="338" alt="teamSarat" src="https://github.com/user-attachments/assets/967e8428-7794-4723-a662-47af833f18fb" />
+)
 
 ![System Architecture](images/system-architecture.png)
 
