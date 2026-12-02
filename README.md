@@ -25,7 +25,8 @@ It monitors remote oil and gas pipelines by combining satellite IoT communicatio
 The mission has four segments.
 
 <p align="center">
-  <img width="700" alt="System architecture" src="https://github.com/user-attachments/assets/b59bcc1a-5afd-447f-a731-ea54df7e9f3c" />
+  <img width="700" alt="System architecture" src="<img width="504" height="365" alt="image" src="https://github.com/user-attachments/assets/258cecf2-43d0-4822-a276-56705617ff3d" />
+" />
 </p>
 
 **1. In-Field IIoT Segment**
