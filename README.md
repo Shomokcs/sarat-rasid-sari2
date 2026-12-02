@@ -1,4 +1,5 @@
 # 🛰️ SARAT-RASID | SARI-II Mission
+# SARAT-RASID | SARI-II Mission
 
 ### 6U CubeSat Concept for Remote Oil and Gas Pipeline Monitoring
 
@@ -25,20 +26,21 @@ It monitors remote oil and gas pipelines by combining satellite IoT communicatio
 The mission has four segments.
 
 <p align="center">
-  <img width="700" alt="System architecture" src="<img width="504" height="365" alt="image" src="https://github.com/user-attachments/assets/258cecf2-43d0-4822-a276-56705617ff3d" />
-" />
+<img width="504" height="365" alt="Screenshot 2026-12-02 090247" src="https://github.com/user-attachments/assets/168cc33a-3b14-42c4-84ef-dcea2b2f0446" />
+
 </p>
 
+
 **1. In-Field IIoT Segment**
-- Sensors measure pressure, vibration, temperature, and methane.
-- An edge gateway filters anomalies and processes data in the field.
+- Sensors measure pressure, vibration, methane, temperature, and corrosion protection.
+- A field gateway uses a TinyML microcontroller to filter anomalies and compress data in the field.
 
 **2. Space Segment**
 - An NB-IoT receiver is the primary payload. It receives sensor data and relays it.
 - A multispectral VNIR camera is the secondary payload for Earth Observation.
 
 **3. Ground Segment**
-- The ground station receives satellite data.
+- The Riyadh ground station (GS-RUH) receives satellite data.
 - It links the satellite to the ground infrastructure.
 
 **4. Data Segment**
@@ -60,7 +62,7 @@ I am a Computer Science team member. I worked on the Data Segment and the softwa
 - 6U CubeSat
 - Industrial Internet of Things (IIoT)
 - NB-IoT and Non-Terrestrial Networks (NTN)
-- Edge anomaly detection
+- TinyML and edge anomaly detection
 - Earth Observation (EO)
 - Multispectral VNIR camera
 - Ground segment and data processing
